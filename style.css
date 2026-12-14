@@ -17,6 +17,12 @@ p {
   margin: 0;
 }
 
+a {
+  font-weight: bold;
+  text-decoration: none;
+  color: #596d48;
+}
+
 label {
   display: block;
   text-transform: uppercase;
@@ -43,6 +49,17 @@ input:user-invalid {
   outline-offset: -2px;
 }
 
+button {
+  flex-grow: 0;
+  padding: 16px 64px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #596d48;
+  color: white;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
 .image-container {
   position: relative;
 }
@@ -57,7 +74,7 @@ input:user-invalid {
   font-family: "Norse Bold";
   font-size: 100px;
   position: absolute;
-  top: 200px;
+  top: 150px;
   width: 100%;
   display: flex;
   justify-content: center;
@@ -80,7 +97,7 @@ input:user-invalid {
   justify-content: flex-end;
   gap: 32px;
   background-color: #f9fafb;
-  height: 366px;
+  height: 316px;
   padding-bottom: 64px;
   padding-left: 48px;
   padding-right: 400px;
@@ -99,12 +116,20 @@ input:user-invalid {
 .form-title {
   font-size: 24px;
   font-weight: bold;
-  margin: 32px 0;
+  margin: 16px 0;
 }
 
 .input-container {
   display: flex;
   flex-wrap: wrap;
-  gap: 32px 64px;
+  gap: 16px 64px;
   width: 600px;
+}
+
+.submit-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 32px 48px;
+  gap: 32px;
 }
