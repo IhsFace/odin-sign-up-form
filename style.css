@@ -10,7 +10,10 @@ body {
 }
 
 main {
+  display: flex;
+  flex-direction: column;
   width: 75vw;
+  height: 100vh;
 }
 
 p {
@@ -48,7 +51,6 @@ input:user-invalid {
 }
 
 button {
-  flex-grow: 0;
   padding: 16px 64px;
   font-size: 18px;
   border: none;
@@ -56,6 +58,12 @@ button {
   background-color: #596d48;
   color: white;
   box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .image-container {
@@ -104,11 +112,11 @@ button {
 }
 
 .form-container {
-  display: flex;
-  flex-direction: column;
   padding-left: 48px;
   padding-bottom: 48px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 1;
 }
 
 .form-title {
@@ -126,10 +134,12 @@ button {
 
 .submit-container {
   display: flex;
+  flex: 1;
   flex-direction: column;
   align-items: flex-start;
   padding: 32px 48px;
   gap: 32px;
+  background-color: #f9fafb;
 }
 
 .creator-credit {
