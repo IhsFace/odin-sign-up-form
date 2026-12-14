@@ -18,9 +18,7 @@ p {
 }
 
 a {
-  font-weight: bold;
-  text-decoration: none;
-  color: #596d48;
+  color: white;
 }
 
 label {
@@ -132,4 +130,19 @@ button {
   align-items: flex-start;
   padding: 32px 48px;
   gap: 32px;
+}
+
+.creator-credit {
+  position: absolute;
+  bottom: 16px;
+  width: 100%;
+  color: white;
+  text-align: center;
+  opacity: 0.75;
+}
+
+.login {
+  font-weight: bold;
+  text-decoration: none;
+  color: #596d48;
 }
