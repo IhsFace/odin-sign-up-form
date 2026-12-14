@@ -5,6 +5,7 @@
 
 body {
   margin: 0;
+  font-family: system-ui, sans-serif;
   display: flex;
 }
 
@@ -14,6 +15,32 @@ main {
 
 p {
   margin: 0;
+}
+
+label {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+input {
+  padding: 8px 12px;
+  font-size: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+input:focus {
+  outline: 2px solid #7894e4;
+  outline-offset: -2px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+input:user-invalid {
+  outline: 2px solid #c13636;
+  outline-offset: -2px;
 }
 
 .image-container {
@@ -47,7 +74,6 @@ p {
 }
 
 .intro-container {
-  font-family: sans-serif;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -60,4 +86,25 @@ p {
   padding-right: 400px;
   font-size: 24px;
   font-weight: bold;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  padding-left: 48px;
+  padding-bottom: 48px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.form-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 32px 0;
+}
+
+.input-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 64px;
+  width: 600px;
 }
